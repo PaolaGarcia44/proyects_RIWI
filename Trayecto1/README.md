@@ -1,6 +1,63 @@
-BITACORA DEL RETO 1: RUEDA LIBRE
+# RUEDA LIBRE
 
-1. Archivos revisados
+## Descripción del proyecto
+
+Rueda Libre es una página web para una empresa que alquila bicicletas en Medellín. En la página se puede ver la flota, las tarifas, los recorridos y también se puede hacer una reserva. Además hice Rueda Nocturna, que es una landing para salidas en bici de noche (de jueves a sábado) con planes, rutas y un formulario de inscripción.
+
+El proyecto lo fui armando por partes: primero solo HTML con etiquetas semánticas, después CSS propio, después Bootstrap 5 y al final Tailwind con DaisyUI. En este README dejé toda la bitácora de como fue ese proceso.
+
+ 
+## Enlaces publicados
+ 
+- Rueda Libre:https://paolagarcia44.github.io/proyects_RIWI/main/Trayecto1/DAY1.html
+- Rueda Nocturna: https://paolagarcia44.github.io/proyects_RIWI/main/Trayecto1/Nocturna/componentes.html
+- Repositorio: https://github.com/PaolaGarcia44/proyects_RIWI/tree/main/Trayecto1
+
+## Páginas
+ 
+| Página        | Archivo                             |
+|---------------|-------------------------------------|
+| Inicio        | `DAY1.html`                         |
+| Reservas      | `paginas/reservas.html`             |
+| Tarifas       | `paginas/tarifas.html`              |
+| Rueda Nocturna| `Nocturna/componentes.html`         |
+
+## Tecnologías
+ 
+- HTML5 y CSS3
+- Bootstrap 5 (en Rueda Libre)
+- Tailwind CSS 4 y DaisyUI (en Rueda Nocturna)
+- Bootstrap Icons
+- Git y GitHub
+- DevTools, el validador del W3C y WebAIM Contrast Checker
+
+### Mi recomendación para Rueda Libre
+ 
+Yo recomiendo seguir con **Tailwind** para Rueda Libre. Es verdad que al comienzo toca aprender más clases y eso demora, pero deja mantener los colores, los botones y las tarjetas con el estilo propio del proyecto. Además ayuda a que la página se vea bien en celular, tablet y computador.
+ 
+Bootstrap también es buena opción si se necesita sacar una página rápido, pero Tailwind se ajusta mejor a la imagen que quiere tener Rueda Libre.
+ 
+## Capturas
+ 
+### Escritorio
+![Escritorio](img/capturas/escritorio.png)
+
+### Celular
+![Celular](img/capturas/celular.png)
+
+### Modo oscuro
+![Modo oscuro](img/capturas/oscuro.png)
+
+## Aprendizajes
+La verdad tailwind no me gusto sin usar libreria era mucho más dificil, pero sin la libreria
+es un dolor de cabeza, apredi varias cosas pero principalmente en que el front-end no se me da mucho 
+jajja , continuando con la idea es que boopstrap es un poco más rapido de implementar pero es más 
+estructurado tailwind. 
+
+## Autora:
+# PAOLA ANDREA GARCIA TANGARIFE 
+ 
+## 1. Archivos revisados
 
 - DAY1.html: página de inicio del sitio.
 - paginas/reservas.html: formulario para solicitar una reserva.
@@ -12,7 +69,7 @@ No se encontraron archivos CSS ni JavaScript en Reto1. Se documenta su papel
 previsto en la sección 3, pero actualmente el navegador presenta la estructura
 y ejecuta la validación nativa de HTML.
 
-2. Rol de HTML, CSS y JavaScript
+## 2. Rol de HTML, CSS y JavaScript
 
 - HTML: define la estructura, el contenido y el significado de la interfaz.
   Ejemplo concreto de las etiquetas y pestañas;
@@ -30,19 +87,18 @@ y ejecuta la validación nativa de HTML.
   plan y la cantidad. No se agregó JavaScript todavia por que esta en construcción desde cero de estructura,
   pero el formulario actual funciona con validación HTML nativa.
 
-3. Comunicación HTTP local
+## 3. Comunicación HTTP local
 
 Para probar códigos HTTP se debe servir la carpeta Reto1 con un servidor local
 en el puerto 8000. Los resultados registrados son:
 
 REGISTRO DE PETICIONES HTTP
 
-+----------------------------------------------+------------+-----------+-------+---------------------------+--------------------------------------------+
-| Petición                                     | Protocolo  | Host      | Puerto| Ruta                      | Resultado                                  |
-+----------------------------------------------+------------+-----------+-------+---------------------------+--------------------------------------------+
-| http://localhost:8000/DAY1.html              | HTTP       | localhost | 8000  | /DAY1.html                | 200 OK: documento encontrado               |
-| http://localhost:8000/ruta-inexistente.html  | HTTP       | localhost | 8000  | /ruta-inexistente.html    | 404 Not Found: recurso inexistente         |
-+----------------------------------------------+------------+-----------+-------+---------------------------+--------------------------------------------+
+| Petición | Protocolo | Host | Puerto | Ruta | Resultado |
+|---|---|---|---|---|---|
+| `http://localhost:8000/DAY1.html` | HTTP | localhost | 8000 | `/DAY1.html` | 200 OK: documento encontrado |
+| `http://localhost:8000/ruta-inexistente.html` | HTTP | localhost | 8000 | `/ruta-inexistente.html` | 404 Not Found: recurso inexistente |
+
 
 La URL local completa se descompone así: `http` es el protocolo, `localhost`
 es el host, `8000` es el puerto y `/DAY1.html` es la ruta del recurso.
@@ -50,7 +106,7 @@ La apertura directa mediante `file:///C:/Users/Paola/proyects_RIWI/Reto1/...`
 usa el protocolo `file`, no tiene host ni puerto HTTP y por eso no permite
 registrar códigos HTTP 200 o 404.
 
-4. Estructura y contenido
+## 4. Estructura y contenido
 
 4.0 Esquema de regiones
 
@@ -96,7 +152,7 @@ formulario dividido en los `fieldset` de datos, alquiler y confirmación.
 - Botón para enviar la reserva.
 - Correo de contacto y horario de atención.
 
-5. Tabla de rutas relativas
+## 5. Tabla de rutas relativas
 
 
 +---------------------------+---------------------------+-------------------------+----------+
@@ -121,36 +177,25 @@ Las rutas se calculan desde la carpeta del archivo que contiene el enlace.
 `../` sube desde paginas hasta Reto1, mientras que una ruta sin `../` busca
 el recurso en la misma carpeta.
 
-6. Semántica HTML: auditoría, hallazgos y correcciones
+## 6. Semántica HTML: auditoría, hallazgos y correcciones
 
 No había etiquetas `div` ni `span` en los tres HTML. Por tanto, no fue
 necesario conservar ninguna de ellas ni justificar su permanencia.
 
 REGISTRO DE HALLAZGOS Y CORRECCIONES
 
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| Hallazgo                                                                             | Corrección aplicada                                                                  |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| Se usaba <center>, una etiqueta de presentación obsoleta, para agrupar contenido.    |Se eliminó en encabezados. Las imágenes promocionales se agruparon con figure y       |
-|                                                                                      | figcaption, y las llamadas a la acción con p y a. CSS podrá controlar la alineación. |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| El botón de envío contenía un enlace a DAY1.html, por lo que no enviaba la reserva.  | Se dejó un único <button type="submit">Enviar reserva</button>.                      |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| El label de tipo de bicicleta apuntaba a tipo, pero el select tenía id y name        | Se normalizó a id="tipo" y name="tipo".                                              |
-| con espacios.                                                                        |                                                                                      |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| El campo documento tenía un title que hablaba de comenzar por 3, regla del celular.  | Se corrigió el mensaje para indicar entre 6 y 10 dígitos.                            |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| Celular tenía required repetido y mensajes poco precisos.                            | Se dejó un solo required y se aclaró que debe tener 10 dígitos y comenzar por 3.     |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| scope="row" estaba aplicado a celdas td de valores y recorridos.                     |Se retiró de los td; se mantuvo en los encabezados th donde corresponde.              |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| El título de tarifas no tenía espacio antes de la barra vertical.                    | Se corrigió a "Tarifas | Rueda Libre".                                               |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
-| Enlaces abiertos en otra pestaña no tenían siempre una relación de seguridad.        | Se agregó rel="noopener noreferrer" a los enlaces con target="_blank".               |
-+--------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
+| Hallazgo | Corrección aplicada |
+|---|---|
+| Se usaba `<center>`, una etiqueta de presentación obsoleta, para agrupar contenido. | Se eliminó en encabezados. Las imágenes promocionales se agruparon con `figure` y `figcaption`, y las llamadas a la acción con `p` y `a`. CSS podrá controlar la alineación. |
+| El botón de envío contenía un enlace a `DAY1.html`, por lo que no enviaba la reserva. | Se dejó un único `<button type="submit">Enviar reserva</button>`. |
+| El label de tipo de bicicleta apuntaba a `tipo`, pero el select tenía `id` y `name` con espacios. | Se normalizó a `id="tipo"` y `name="tipo"`. |
+| El campo documento tenía un `title` que hablaba de comenzar por 3, regla del celular. | Se corrigió el mensaje para indicar entre 6 y 10 dígitos. |
+| Celular tenía `required` repetido y mensajes poco precisos. | Se dejó un solo `required` y se aclaró que debe tener 10 dígitos y comenzar por 3. |
+| `scope="row"` estaba aplicado a celdas `td` de valores y recorridos. | Se retiró de los `td`; se mantuvo en los encabezados `th` donde corresponde. |
+| El título de tarifas no tenía espacio antes de la barra vertical. | Se corrigió a "Tarifas \| Rueda Libre". |
+| Enlaces abiertos en otra pestaña no tenían siempre una relación de seguridad. | Se agregó `rel="noopener noreferrer"` a los enlaces con `target="_blank"`. |
 
-7. Justificación de controles
+## 7. Justificación de controles
 
 - Nombre completo: `text`, porque recibe texto; es obligatorio y tiene mínimo
   3 caracteres.
@@ -166,31 +211,29 @@ REGISTRO DE HALLAZGOS Y CORRECCIONES
 - Comentarios: `textarea`, porque permite texto libre y es opcional.
 - Políticas: `checkbox` obligatorio, porque registra una aceptación explícita.
 
-8. Tabla de pruebas de validación
+## 8. Tabla de pruebas de validación
 Cada prueba se plantea con los demás campos válidos y se intenta enviar el
 formulario.
 
 TABLA DE PRUEBAS DE VALIDACIÓN DEL FORMULARIO
+| Campo | Dato de prueba | Resultado esperado | Resultado obtenido |
+|---|---|---|---|
+| Nombre completo | Ana | Rechazar por tener menos de 3 caracteres. | Bloqueado por `minlength`. |
+| Documento | 12345 | Rechazar por tener menos de 6 dígitos. | Bloqueado por `pattern`. |
+| Documento | 12345678901 | Rechazar por tener más de 10 dígitos. | Bloqueado por `pattern`. |
+| Correo | correo-invalido | Rechazar por formato incorrecto. | Bloqueado por `type=email`. |
+| Celular | 2123456789 | Rechazar por no comenzar por 3. | Bloqueado por `pattern`. |
+| Celular | 300123456 | Rechazar por no tener 10 dígitos. | Bloqueado por `minlength`/`pattern`. |
+| Fecha | 2026-10-31 | Rechazar por ser anterior al mínimo. | Bloqueado por `min`. |
+| Fecha | 2027-01-01 | Rechazar por ser posterior al máximo. | Bloqueado por `max`. |
+| Tipo de bicicleta | Opción inicial vacía | Rechazar por no seleccionar tipo. | Bloqueado por `required`. |
+| Plan | Opción inicial vacía | Rechazar por no seleccionar plan. | Bloqueado por `required`. |
+| Cantidad | 0 | Rechazar por ser menor que 1. | Bloqueado por `min`. |
+| Cantidad | 7 | Rechazar por ser mayor que 6. | Bloqueado por `max`. |
+| Recorrido guiado | Opción inicial vacía | Rechazar por no seleccionar recorrido. | Bloqueado por `required`. |
+| Políticas | Casilla sin marcar | Rechazar por no aceptar políticas. | Bloqueado por `required`. |
 
-+--------------------+------------------------+----------------------------------------------+--------------------------------------+
-| Campo              | Dato de prueba         | Resultado esperado                           | Resultado obtenido                   |
-+--------------------+------------------------+----------------------------------------------+--------------------------------------+
-| Nombre completo    | Ana                    | Rechazar por tener menos de 3 caracteres.    | Bloqueado por minlength.             |
-| Documento          | 12345                  | Rechazar por tener menos de 6 dígitos.       | Bloqueado por pattern.               |
-| Documento          | 12345678901            | Rechazar por tener más de 10 dígitos.        | Bloqueado por pattern.               |
-| Correo             | correo-invalido        | Rechazar por formato incorrecto.             | Bloqueado por type=email.            |
-| Celular            | 2123456789             | Rechazar por no comenzar por 3.              | Bloqueado por pattern.               |
-| Celular            | 300123456              | Rechazar por no tener 10 dígitos.            | Bloqueado por minlength/pattern.     |
-| Fecha              | 2026-10-31             | Rechazar por ser anterior al mínimo.         | Bloqueado por min.                   |
-| Fecha              | 2027-01-01             | Rechazar por ser posterior al máximo.        | Bloqueado por max.                   |
-| Tipo de bicicleta  | Opción inicial vacía   | Rechazar por no seleccionar tipo.            | Bloqueado por required.              |
-| Plan               | Opción inicial vacía   | Rechazar por no seleccionar plan.            | Bloqueado por required.              |
-| Cantidad           | 0                      | Rechazar por ser menor que 1.                | Bloqueado por min.                   |
-| Cantidad           | 7                      | Rechazar por ser mayor que 6.                | Bloqueado por max.                   |
-| Recorrido guiado   | Opción inicial vacía   | Rechazar por no seleccionar recorrido.       | Bloqueado por required.              |
-| Políticas          | Casilla sin marcar     | Rechazar por no aceptar políticas.           | Bloqueado por required.              |
-+--------------------+------------------------+----------------------------------------------+--------------------------------------+
-9. Auditoría de accesibilidad
+## 9. Auditoría de accesibilidad
 
 - Todos los documentos tienen `lang="es"`, `charset` y `viewport`.
 - Los encabezados siguen una jerarquía de página, secciones y artículos.
@@ -206,7 +249,7 @@ TABLA DE PRUEBAS DE VALIDACIÓN DEL FORMULARIO
 - Pendiente para una futura hoja CSS: conservar foco visible, no depender solo
   del color y adaptar tablas e imágenes a pantallas pequeñas.
 
-10. Mapa de uso de color y contraste
+ ## 10. Mapa de uso de color y contraste
 
 +------------------+----------+---------------------------------------------+
 | Color            | Código   | Uso propuesto                               |
@@ -219,27 +262,25 @@ TABLA DE PRUEBAS DE VALIDACIÓN DEL FORMULARIO
 | Gris Asfalto     | #5E5E5D  | Texto secundario sobre fondos claros.     |
 +------------------+----------+---------------------------------------------+
 
-11. CLASIFICACIÓN DE COMBINACIONES DE COLOR
+## 11. CLASIFICACIÓN DE COMBINACIONES DE COLOR
 
 Criterio WCAG AA:
 - Texto normal: contraste mínimo de 4.5:1.
 - Texto grande: contraste mínimo de 3:1.
 - Menos de 3:1: no apto para texto, ni siquiera grande.
 
-+--------------------------------+----------------------+----------------------------+-------------------------------------------+
-| Combinación                    | Contraste aproximado | Clasificación              | Uso                                       |
-+--------------------------------+----------------------+----------------------------+-------------------------------------------+
-| Blanco sobre Naranja Pedal     | 2.8:1                | No apta                    | No usar para texto sobre naranja.         |
-| Blanco sobre Verde Ruta        | 4.94:1               | Apta para texto normal     | Texto blanco en botones verdes.           |
-| Azul Noche sobre Naranja Pedal | 5.28:1               | Apta para texto normal     | Texto azul sobre fondo naranja.           |
-| Azul Noche sobre Crema         | 14.29:1              | Apta para texto normal     | Texto principal sobre fondo crema.        |
-| Gris Asfalto sobre Crema       | 6.24:1               | Apta para texto normal     | Texto secundario sobre fondo crema.       |
-| Verde Ruta sobre Crema         | 4.75:1               | Apta para texto normal     | Texto verde sobre fondo crema.            |
-| Naranja Pedal sobre Crema      | 2.7:1                | No apta                    | No usar para texto sobre crema.           |
-| Blanco sobre Azul Noche        | 14.84:1              | Apta para texto normal     | Texto blanco sobre fondo azul oscuro.     |
-+--------------------------------+----------------------+----------------------------+-------------------------------------------+
+| Combinación | Contraste aproximado | Clasificación | Uso |
+|---|---|---|---|
+| Blanco sobre Naranja Pedal | 2.8:1 | No apta | No usar para texto sobre naranja. |
+| Blanco sobre Verde Ruta | 4.94:1 | Apta para texto normal | Texto blanco en botones verdes. |
+| Azul Noche sobre Naranja Pedal | 5.28:1 | Apta para texto normal | Texto azul sobre fondo naranja. |
+| Azul Noche sobre Crema | 14.29:1 | Apta para texto normal | Texto principal sobre fondo crema. |
+| Gris Asfalto sobre Crema | 6.24:1 | Apta para texto normal | Texto secundario sobre fondo crema. |
+| Verde Ruta sobre Crema | 4.75:1 | Apta para texto normal | Texto verde sobre fondo crema. |
+| Naranja Pedal sobre Crema | 2.7:1 | No apta | No usar para texto sobre crema. |
+| Blanco sobre Azul Noche | 14.84:1 | Apta para texto normal | Texto blanco sobre fondo azul oscuro. |
 
-12. MAPA DE USO DE COLOR ELEGIDO
+## 12. MAPA DE USO DE COLOR ELEGIDO
 
 Las combinaciones que más me gustan por el momento son Azul Noche con
 Crema y Azul Noche con Blanco. Se propone aplicarlas así:
@@ -265,7 +306,7 @@ Blanco sobre Naranja Pedal y Naranja Pedal sobre Crema no alcanzan el mínimo
 de 3:1 para texto grande, por lo que no se usarán para texto. El naranja se
 reservará para acentos visuales o se combinará con texto Azul Noche.
 
-13. PALETA PROPUESTA POR EL CLIENTE
+## 13. PALETA PROPUESTA POR EL CLIENTE
 
 El cliente propuso los siguientes códigos.
 
@@ -278,7 +319,8 @@ El cliente propuso los siguientes códigos.
 | Crema            | #FAF6EF| Fondo general                        |
 | Gris Asfalto     | #5B6470| Texto secundario                     |
 +------------------+----------+--------------------------------------+
-14. Resumen de cambios
+
+## 14. Resumen de cambios
 
 Se actualizaron DAY1.html, paginas/reservas.html y paginas/tarifas.html para
 corregir semántica, asociación de controles, envío del formulario, encabezados
@@ -289,16 +331,12 @@ la auditoría de accesibilidad y el mapa de uso de color.
 
 COMPROBACIÓN DE HERENCIA CSS EN DEVTOOLS
 
-TABLA DE COMPROBACIÓN
-+----------------------+----------------------+--------------------------+------------------------------------------+
-| Tipo de propiedad    | Propiedad CSS        | Valor observado          | Comprobación                             |
-+----------------------+----------------------+--------------------------+------------------------------------------+
-| Se hereda            | color                | rgb(25, 25, 112)       | El elemento hijo puede heredar el color|
-|                      |                      |                          | de su elemento padre.                    |
-+----------------------+----------------------+--------------------------+------------------------------------------+
-| No se hereda         | display              | block / list-item        | Cada elemento tiene su propio valor de   |
-|                      |                      |                          | visualización.                           |
-+----------------------+----------------------+--------------------------+------------------------------------------+
+**Tabla de comprobación**
+
+| Tipo de propiedad | Propiedad CSS | Valor observado | Comprobación |
+|---|---|---|---|
+| Se hereda | `color` | `rgb(25, 25, 112)` | El elemento hijo puede heredar el color de su elemento padre. |
+| No se hereda | `display` | `block` / `list-item` | Cada elemento tiene su propio valor de visualización. |
 
 PROCEDIMIENTO REALIZADO:
 
@@ -600,7 +638,7 @@ esas cosas son:
 como @layer, variables CSS, @property y reglas para los elementos HTML
 Estilos de reinicio (Preflight), que modifican los estilos predeterminados del navegador.
 
---------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------
 REGLAS DEL KIT
 
 Durante la experimentación con Tailwind.css pude aplicar varios tipos de radios de bordes,escala de espaciados,y mismo 
@@ -610,16 +648,15 @@ alertas.
 
 son las siguientes:
 
-TIPOS DE BORDES       | COLORES                           | TIPOS DE ESPACIADOS | TIPOS DE MARGEN | SEPARACIONES
-----------------------|---------------------------------- |---------------------|-----------------|-------------
-rounded-full          | #FFFDD0                         | p-3                 | mb-3            | gap-5
-rounded-lg            | #EC7C26                         | p-4                 | mb-4            | gap-6
-rounded-xl            | #317F43                         | p-5                 | mt-2            | space-y-4
-                      | #FFFFFF                         | p-6                 | my-4            |
-                      | bg-gray-900                       | px-3                |                 |
-                      | Otros subtonos de la misma paleta | px-4                |                 | 
-
------------------------------------------------------------------------------------------------------------------
+| Tipos de bordes | Colores | Tipos de espaciados | Tipos de margen | Separaciones |
+|---|---|---|---|---|
+| `rounded-full` | `#FFFDD0` | `p-3` | `mb-3` | `gap-5` |
+| `rounded-lg` | `#EC7C26` | `p-4` | `mb-4` | `gap-6` |
+| `rounded-xl` | `#317F43` | `p-5` | `mt-2` | `space-y-4` |
+| | `#FFFFFF` | `p-6` | `my-4` | |
+| | `bg-gray-900` | `px-3` | | |
+| | Otros subtonos de la misma paleta | `px-4` | | |
+---------------------------------------------------------------------------------------------------------
 
 CONTRASTE DE COLORES EN COMPONENTES.HTML
 como cambie los colores y no utilice con la sugerencia que salia inicialmente las contrastes de colores son diferentes Aunque uso algunos de los sugeridos
@@ -666,35 +703,27 @@ ANÁLISIS DE LISTAS DE CLASES REPETIDAS EN LA LANDING
 Se revisó `Nocturna/componentes.html` y se contó cada coincidencia exacta de la lista
 contenida dentro de un atributo `class`. Los resultados más repetidos son:
 
-COMPONENTE / USO              | LISTA DE CLASES                                                                                                      | VECES
-------------------------------|----------------------------------------------------------------------------------------------------------------------|------
-Etiquetas de datos de rutas   | text-sm text-gray-500 dark:text-gray-300                                                                             | 9
-Valores de datos de rutas     | text-xl font-bold text-gray-900 dark:text-white                                                                      | 9
-Tarjetas de "Cómo funciona"   | text-center p-4 bg-white text-gray-900 dark:bg-gray-800 dark:text-white rounded-xl border-2 border-gray-200          | 4
-                              | dark:border-gray-700 shadow-md                                                                                       |
-Números de pasos              | text-4xl font-bold text-orange-700 dark:text-orange-400                                                              | 4
-Títulos de pasos              | text-xl font-bold my-2                                                                                               | 4
-Enlaces del menú              | rounded-lg hover:bg-terracota hover:text-gray-900 dark:hover:bg-orange-700 dark:hover:text-white                     | 3
-Espaciado de secciones        | p-4 md:p-8 lg:p-12                                                                                                   | 3
-Contenedores principales      | max-w-5xl mx-auto px-4                                                                                               | 3
-Tarjetas de rutas             | text-center text-gray-900 dark:text-white px-4 pb-4 bg-white dark:bg-gray-800 grid rounded-xl border-2               |
-                              | border-gray-200 dark:border-gray-700 shadow-md hover:border-orange-700 dark:hover:border-orange-400                  |
-                              | hover:shadow-xl hover:bg-orange-200 dark:hover:bg-gray-700 transition-all duration-300 cursor-pointer                | 3
-Imágenes de rutas             | h-52 w-full object-cover rounded-xl                                                                                  | 3
-Títulos de rutas              | text-2xl font-bold my-4                                                                                              | 3
-Botones "Reservar"            | bg-cyan-700 dark:bg-cyan-700 text-white shadow-lg shadow-cyan-500/50 w-1/2 mx-auto rounded-full px-3 py-1 text-sm    | 3
-Botones "Inscríbete"          | btn bg-[#EC7C26] text-gray-900 border-none hover:bg-orange-700 hover:text-white dark:bg-orange-700                   |
-                              | dark:text-white dark:hover:bg-orange-800                                                                             | 2
-Textos introductorios         | text-lg                                                                                                              | 2
-Títulos de sección            | text-2xl md:text-3xl lg:text-4xl p-3 font-bold text-center mb-6 text-white bg-gray-700 dark:bg-gray-950              |
-                              | dark:text-gray-100                                                                                                   | 2
-Etiquetas del formulario      | form-control w-full                                                                                                  | 2
-Texto de etiquetas            | font-bold mb-1                                                                                                       | 2
-Campos de entrada             | input input-bordered w-full bg-white text-gray-900 border-gray-300 placeholder-gray-500 dark:bg-gray-700             |
-                              | dark:text-white dark:border-gray-600 dark:placeholder-gray-300 focus:outline-orange-500                              | 2
-
-
---------------------------------------------------------------------------------------------------------------------------
+| Componente / uso | Lista de clases | Veces |
+|---|---|---|
+| Etiquetas de datos de rutas | `text-sm text-gray-500 dark:text-gray-300` | 9 |
+| Valores de datos de rutas | `text-xl font-bold text-gray-900 dark:text-white` | 9 |
+| Tarjetas de "Cómo funciona" | `text-center p-4 bg-white text-gray-900 dark:bg-gray-800 dark:text-white rounded-xl border-2 border-gray-200 dark:border-gray-700 shadow-md` | 4 |
+| Números de pasos | `text-4xl font-bold text-orange-700 dark:text-orange-400` | 4 |
+| Títulos de pasos | `text-xl font-bold my-2` | 4 |
+| Enlaces del menú | `rounded-lg hover:bg-terracota hover:text-gray-900 dark:hover:bg-orange-700 dark:hover:text-white` | 3 |
+| Espaciado de secciones | `p-4 md:p-8 lg:p-12` | 3 |
+| Contenedores principales | `max-w-5xl mx-auto px-4` | 3 |
+| Tarjetas de rutas | `text-center text-gray-900 dark:text-white px-4 pb-4 bg-white dark:bg-gray-800 grid rounded-xl border-2 border-gray-200 dark:border-gray-700 shadow-md hover:border-orange-700 dark:hover:border-orange-400 hover:shadow-xl hover:bg-orange-200 dark:hover:bg-gray-700 transition-all duration-300 cursor-pointer` | 3 |
+| Imágenes de rutas | `h-52 w-full object-cover rounded-xl` | 3 |
+| Títulos de rutas | `text-2xl font-bold my-4` | 3 |
+| Botones "Reservar" | `bg-cyan-700 dark:bg-cyan-700 text-white shadow-lg shadow-cyan-500/50 w-1/2 mx-auto rounded-full px-3 py-1 text-sm` | 3 |
+| Botones "Inscríbete" | `btn bg-[#EC7C26] text-gray-900 border-none hover:bg-orange-700 hover:text-white dark:bg-orange-700 dark:text-white dark:hover:bg-orange-800` | 2 |
+| Textos introductorios | `text-lg` | 2 |
+| Títulos de sección | `text-2xl md:text-3xl lg:text-4xl p-3 font-bold text-center mb-6 text-white bg-gray-700 dark:bg-gray-950 dark:text-gray-100` | 2 |
+| Etiquetas del formulario | `form-control w-full` | 2 |
+| Texto de etiquetas | `font-bold mb-1` | 2 |
+| Campos de entrada | `input input-bordered w-full bg-white text-gray-900 border-gray-300 placeholder-gray-500 dark:bg-gray-700 dark:text-white dark:border-gray-600 dark:placeholder-gray-300 focus:outline-orange-500` | 2 |
+---------------------------------------------------------------------------------------------------------
 Este es e resultado que salio en DEVTOOLS:
 Nocturna: 56kb
 libre css:  BOOSTRAP.min.css : 155.85kb
