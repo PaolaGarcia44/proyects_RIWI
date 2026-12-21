@@ -820,3 +820,34 @@ los componentes.
 CONTRARELOJ 1: TIEMPO REGISTRADO DE LA ACTIVIDAD ME GASTE 1 HORA 
 CONTRARELOJ 2: TIEMPO REGISTRADO DE LA ACTIVIDAD ME GASTE 40 MINUTOS
 CONTRARELOJ 3: TIEMPO REGISTRADO DE LA ACTIVIDAD ME GASTE 1 HORA
+
+-----------------------------------------------------------------------------------------------------
+## Inicio de integración de JAVASCRIPT
+
+se realizó la integración de JS, donde se prueba si funciona con el navegador de chrome variables de tarifas,
+ en las 3 paginas si funciona correctamente y se comprobo directamente en la consola del navegador si cargan y funcionan
+ las variables codificadas.
+
+conexión de JS a HTML es correcto:
+
+### Tarifas
+![Integración JavaScript en tarifas](Trayecto1/img/capturas/integracion_js_correcta_tarifas.html.png)
+
+### Reservas
+![Integración JavaScript en reservas](Trayecto1/img/capturas/integracion_js_correcta_reservas.html.png)
+
+### Inicio
+![Integración JavaScript en inicio](Trayecto1/img/capturas/integracion_js_correcta_inicio.html.png)
+
+correcto funcionamiento de JS en console:
+
+## Evidencias de integración de JavaScript
+
+### Tarifas
+![Integración JavaScript en tarifas](Trayecto1/img/capturas/integracion_js_correcta_tarifas.html.png)
+
+### Reservas
+![Integración JavaScript en reservas](Trayecto1/img/capturas/integracion_js_correcta_reservas.html.png)
+
+### Inicio
+![Integración JavaScript en inicio](Trayecto1/img/capturas/integracion_js_correcta_inicio.html.png)

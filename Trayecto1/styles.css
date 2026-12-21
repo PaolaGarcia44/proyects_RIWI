@@ -296,7 +296,7 @@ table {
     background-color: var(--color-blanco);
 }
 
-th,
+
 td {
     padding: 0.75rem;
     border: 1px solid #D5CEC5;
@@ -305,7 +305,7 @@ td {
 
 th {
     background-color: var(--color-verde-ruta);
-    color: var(--color-blanco);
+    color: var(--dark-coffee);
 }
 
 
