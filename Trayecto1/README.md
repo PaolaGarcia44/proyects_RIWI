@@ -828,26 +828,14 @@ se realizó la integración de JS, donde se prueba si funciona con el navegador 
  en las 3 paginas si funciona correctamente y se comprobo directamente en la consola del navegador si cargan y funcionan
  las variables codificadas.
 
-conexión de JS a HTML es correcto:
+## Conexión de JS a HTML
 
-### Tarifas
-![Integración JavaScript en tarifas](Trayecto1/img/capturas/integracion_js_correcta_tarifas.html.png)
+- [Captura de integración JS - Tarifas](img/capturas/integracion_js_correcta_tarifas.html.png)
+- [Captura de integración JS - Reservas](img/capturas/integracion_js_correcta_reservas.html.png)
+- [Captura de integración JS - Inicio](img/capturas/integracion_js_correcta_inicio.html.png)
 
-### Reservas
-![Integración JavaScript en reservas](Trayecto1/img/capturas/integracion_js_correcta_reservas.html.png)
+## Correcto funcionamiento de JS en Console
 
-### Inicio
-![Integración JavaScript en inicio](Trayecto1/img/capturas/integracion_js_correcta_inicio.html.png)
-
-correcto funcionamiento de JS en console:
-
-## Evidencias de integración de JavaScript
-
-### Tarifas
-![Integración JavaScript en tarifas](Trayecto1/img/capturas/integracion_js_correcta_tarifas.html.png)
-
-### Reservas
-![Integración JavaScript en reservas](Trayecto1/img/capturas/integracion_js_correcta_reservas.html.png)
-
-### Inicio
-![Integración JavaScript en inicio](Trayecto1/img/capturas/integracion_js_correcta_inicio.html.png)
+- [Captura de consola - Inicio](img/capturas/captura_funcionamiento_integracion_JS_INICIO.png)
+- [Captura de consola - Reservas](img/capturas/captura_funcionamiento_integracion_JS_RESERVAS.png)
+- [Captura de consola - Tarifas](img/capturas/captura_funcionamiento_integracion_JS_TARIFAS.png)png)
