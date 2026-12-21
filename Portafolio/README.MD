@@ -76,3 +76,12 @@ Explorando el framework Bootstrap, descubrí que no trae efectos de animación p
 
 - **Botón de subir:** el triángulo es un `svg` escrito directamente en el HTML, sin librería. El botón es fijo (`position: fixed`) y sube con `href="#inicio"`.
 - **Desplazamiento suave:** `scroll-behavior: smooth` en `style.css`.
+
+----------------------------------------------------------------------------------------------------------------------
+# implementación de JS en PORTAFOLIO
+
+¿por qué no es undefined y si es null?
+
+por que se sabe que el contenido es vacio y se coloco intencionalmente...se sabe que hay algo y se deja vacio
+para cambiarlo despues,pero undefined puede salir si se imprime un valor que no tiene una variable definida.es
+por eso que sale null por que tenemos la variable y se declaro intencionalmente vacia.
