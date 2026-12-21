@@ -85,3 +85,11 @@ Explorando el framework Bootstrap, descubrí que no trae efectos de animación p
 por que se sabe que el contenido es vacio y se coloco intencionalmente...se sabe que hay algo y se deja vacio
 para cambiarlo despues,pero undefined puede salir si se imprime un valor que no tiene una variable definida.es
 por eso que sale null por que tenemos la variable y se declaro intencionalmente vacia.
+
+¿que se hizo hoy?
+se realizo la integración DE JS, se realiza unas pequeñas pruebas con la creación de variables y sus tipos de 
+variables se une con el html del portafolio y se procede a continuar a verificar si funciona
+
+## Captura de funcionamiento de JavaScript
+
+![Funcionamiento de JavaScript](img/capturadefuncionamientodeJS.png)
