@@ -838,4 +838,58 @@ se realizó la integración de JS, donde se prueba si funciona con el navegador 
 
 - [Captura de consola - Inicio](img/capturas/captura_funcionamiento_integracion_JS_INICIO.png)
 - [Captura de consola - Reservas](img/capturas/captura_funcionamiento_integracion_JS_RESERVAS.png)
-- [Captura de consola - Tarifas](img/capturas/captura_funcionamiento_integracion_JS_TARIFAS.png)png)
+- [Captura de consola - Tarifas](img/capturas/captura_funcionamiento_integracion_JS_TARIFAS.png)
+
+## ACTIVIDAD REALIZADA DIA 2 SEMANA1
+
+¿Qué se agregó?
+
+Solicitud de datos mediante prompt(): tipo de bicicleta, plan, cantidad y día de la semana.
+
+Normalización de las entradas de texto con toLowerCase().
+
+Validación de cantidades utilizando Number.isNaN() y condicionales.
+
+Selección de tarifas mediante switch anidados.
+
+Promoción 2x1 para bicicletas urbanas los martes.
+
+Descuento del 20 % para bicicletas eléctricas de lunes a jueves.
+
+Cálculo del subtotal, descuento y total final.
+
+Visualización de resultados mediante alert() y console.log().
+
+Repetición de cotizaciones mediante un ciclo do...while, con opción de finalizar escribiendo salir.
+
+Uso del operador ternario para mostrar un mensaje sobre la promoción aplicada.
+
+## Pruebas realizadas
+
+| Caso de prueba | Resultado esperado |
+|---|---|
+| 3 bicicletas urbanas, una hora, martes | Total: $20.000 |
+| 1 bicicleta eléctrica, día completo, miércoles | Total: $88.000 |
+| Cantidad igual a 0 | Mensaje de cantidad inválida |
+| Cantidad con texto no numérico | Mensaje de cantidad inválida |
+| Tipo de bicicleta inexistente | Mensaje de tipo no válido |
+| Plan inexistente | Mensaje de plan no válido |
+| Nueva cotización después de una entrada inválida | El menú permite continuar |
+
+
+## Evidencia de funcionamiento
+
+Se realizaron pruebas desde paginas/tarifas.html, verificando los resultados en las ventanas de alerta y en la consola del navegador.
+
+Captura de pantalla:
+- [Captura de consola - Promoción 2x1](img/capturas/DESCUENTO_DEL_20%-BICICLETA_ELECTRICA.png)
+- [Captura de consola - Descuento del 20%](img/capturas/PROMOCION2X1-BICICLETA_URBANA.png)
+- [Captura de consola - Validación de entradas y repetición de menú](img/capturas/VALIDACION_DE_ENTRADAS.png)
+
+## Archivos modificados
+
+ - `js/main.js`
+C:\Users\Paola\proyects_RIWI\Trayecto1\img\capturas\
+## Observaciones
+
+Se implementaron las promociones y las validaciones solicitadas para permitir realizar varias cotizaciones sin detener el menú ante una entrada inválida.
