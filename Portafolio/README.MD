@@ -24,9 +24,6 @@ textos y navbar pero pude investigar que si se puede aplicar con librerias de cs
 
 Explorando el framework Bootstrap, descubrí que no trae efectos de animación para los textos ni para el navbar. Investigué y encontré que sí se pueden agregar con librerías externas de CSS y JavaScript. Así que el portafolio usa las siguientes:
 
-
-
-
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
@@ -93,3 +90,40 @@ variables se une con el html del portafolio y se procede a continuar a verificar
 ## Captura de funcionamiento de JavaScript
 
 ![Funcionamiento de JavaScript](img/capturadefuncionamientodeJS.png)
+
+# implementación de VALIDACIÓN 
+
+## ¿Qué se agregó hoy?
+
+Se agregaron nuevas funcionalidades al archivo `js/main.js`:
+
+- Saludo personalizado según la hora usando `if / else if / else`.
+- Disponibilidad para nuevos proyectos usando un ternario.
+- Validación del nombre, correo y mensaje de contacto.
+- Conteo de arrobas (`@`) mediante un ciclo `for`.
+- Acumulación y reporte de errores en consola.
+
+### Capturas de la funcionalidad
+
+
+![HORA 6](img/Horario6.png) 
+![HORA 13](img/Horario13.png)
+![HORA 20](img/Horario20.png)
+![HORA 0](img/Horario0.png)
+![ERRORES DE @ y false](img/erroresFALSE&&@.png)  
+
+
+### ¿Cómo se probó?
+
+Se realizaron pruebas en la consola del navegador:
+
+- **Saludo:** horas 6, 13, 20 y 0.
+- **Disponibilidad:** valores `true` y `false`.
+- **Correo:** sin arroba, con dos arrobas y con una arroba.
+- **Contacto:** nombre vacío y mensaje con menos de 20 caracteres.
+- **Reporte:** se comprobó que muestra todos los errores juntos.
+
+### Resultado
+
+Se completó la actividad y se practicó el uso de condicionales, ciclos, operadores lógicos y validaciones en JavaScript.
+
