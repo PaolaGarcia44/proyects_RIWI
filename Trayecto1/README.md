@@ -839,7 +839,7 @@ se realizó la integración de JS, donde se prueba si funciona con el navegador 
 - [Captura de consola - Inicio](img/capturas/captura_funcionamiento_integracion_JS_INICIO.png)
 - [Captura de consola - Reservas](img/capturas/captura_funcionamiento_integracion_JS_RESERVAS.png)
 - [Captura de consola - Tarifas](img/capturas/captura_funcionamiento_integracion_JS_TARIFAS.png)
-
+-----------------------------------------
 ## ACTIVIDAD REALIZADA DIA 2 SEMANA1
 
 ¿Qué se agregó?
@@ -886,10 +886,56 @@ Captura de pantalla:
 - [Captura de consola - Descuento del 20%](img/capturas/PROMOCION2X1-BICICLETA_URBANA.png)
 - [Captura de consola - Validación de entradas y repetición de menú](img/capturas/VALIDACION_DE_ENTRADAS.png)
 
-## Archivos modificados
-
- - `js/main.js`
-C:\Users\Paola\proyects_RIWI\Trayecto1\img\capturas\
 ## Observaciones
 
 Se implementaron las promociones y las validaciones solicitadas para permitir realizar varias cotizaciones sin detener el menú ante una entrada inválida.
+
+-----------------------------------------
+## ACTIVIDAD REALIZADA DIA 3 SEMANA 1
+
+¿Qué se agregó?
+
+Refactorización del cotizador, separando las reglas en funciones.
+
+Creación de obtenerTarifa() para consultar los precios.
+
+Creación de aplicarPromocion() para gestionar los descuentos.
+
+Creación de calcularSubtotal() para calcular el valor inicial.
+
+Creación de cotizar() para obtener el total final.
+
+Implementación de parámetros por defecto: cantidad 1 y día "lunes".
+
+Creación de formatearPesos() utilizando un ciclo for para separar los miles.
+
+Organización de las variables temporales dentro de las funciones.
+
+Creación de iniciarCotizador() para conservar el menú y llamar a cotizar().
+
+Implementación de seis pruebas con console.assert().
+
+## Pruebas realizadas
+
+| Caso de prueba                              | Resultado esperado |
+|---------------------------------------------|--------------------|
+| 1 bicicleta urbana, una hora                | Total: $10.000     |
+| 2 bicicletas urbanas, una hora, martes      | Total: $10.000     |
+| 3 bicicletas urbanas, una hora, martes      | Total: $20.000     |
+| 1 bicicleta eléctrica, una hora, lunes      | Total: $20.000     |
+| 2 bicicletas eléctricas, una hora, viernes  | Total: $50.000     |
+| 2 bicicletas de montaña, medio día, viernes | Total: $90.000     |
+
+## Evidencia de funcionamiento
+
+Se agregaron seis pruebas con console.assert() para comprobar las tarifas y promociones. También se conservó el menú interactivo mediante prompt(), alert() y el ciclo do...while.
+
+Captura de pantalla:
+- [Captura de consola - Promoción 2x1](img/capturas/CAPTURA_SEM_1_DIA_3.png)
+
+
+## Observaciones
+
+Se organizó el código para que cada función tenga una responsabilidad específica. El menú ahora utiliza cotizar() en lugar de repetir los cálculos y las condiciones de las promociones.
+
+
