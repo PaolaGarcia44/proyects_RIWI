@@ -90,7 +90,7 @@ variables se une con el html del portafolio y se procede a continuar a verificar
 ## Captura de funcionamiento de JavaScript
 
 ![Funcionamiento de JavaScript](img/capturadefuncionamientodeJS.png)
-
+-----------------------------------------
 # implementación de VALIDACIÓN 
 
 ## ¿Qué se agregó hoy?
@@ -127,3 +127,52 @@ Se realizaron pruebas en la consola del navegador:
 
 Se completó la actividad y se practicó el uso de condicionales, ciclos, operadores lógicos y validaciones en JavaScript.
 
+-----------------------------------------
+### implementación de VALIDACIÓN 
+
+## ¿Qué se agregó hoy?
+
+Creación de obtenerSaludo(hora) mediante una función flecha con retorno implícito.
+
+Creación de validarContacto(nombre, correo, mensaje) para validar los datos y retornar los errores encontrados.
+
+Conteo de arrobas (@) dentro de la función de validación.
+
+Creación de capitalizar(texto) para convertir la primera letra en mayúscula utilizando un ciclo for.
+
+Implementación de crearContadorDeVisitas() mediante un closure para mantener privado el contador.
+
+Simulación de tres visitas utilizando incrementar().
+
+Implementación de ocho comprobaciones con console.assert().
+
+Identificación del scope global, de función y de bloque mediante comentarios.
+
+Conservación de los datos personales, la tarjeta de presentación y la disponibilidad del portafolio.
+
+### Capturas de la funcionalidad
+
+
+![HORA 6](img/capturadia3.png) 
+
+
+### ¿Cómo se probó?
+
+| Caso de prueba | Resultado esperado |
+|---|---|
+| `obtenerSaludo(8)` | Buenos días |
+| `obtenerSaludo(15)` | Buenas tardes |
+| Contacto con datos válidos | Retorna una cadena vacía |
+| Contacto con datos inválidos | Retorna los mensajes de error |
+| `capitalizar("rueda libre")` | Rueda libre |
+| `capitalizar("")` | Cadena vacía |
+| Crear contador de visitas | Inicia en 0 y no permite acceder directamente a la variable privada |
+| Incrementar el contador tres veces | Total: 3 visitas |
+
+### Resultado
+
+Se organizaron las reglas del día anterior en funciones reutilizables para evitar repetir la misma lógica.
+
+También se implementó un closure para mantener privado el contador de visitas.
+
+Con esta actividad practiqué funciones, parámetros, ciclos, scope y manejo de estado privado en JavaScript.
